@@ -150,10 +150,3 @@ Writes cropped outputs into `./faces/cropped_images/`.
 
 ---
 
-## License
-
-Add your preferred license here (MIT, Apache-2.0, etc.).
-
-## Contact
-
-Questions or suggestions? Open an issue or contact the maintainer.
